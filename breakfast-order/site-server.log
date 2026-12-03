@@ -123995,3 +123995,2658 @@ BrokenPipeError: [Errno 32] Broken pipe
 127.0.0.1 - - "GET /.env.txt HTTP/1.1" 404 -
 127.0.0.1 - - code 404, message Not Found
 127.0.0.1 - - "GET /actuator/health HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /favicon.png HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /apple-touch-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /logo.png HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /robots.txt HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /robots.txt HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /sitemap.xml HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /.well-known/security.txt HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /index.php?columns=id%2Cname&ctrl=frontentityselect&entity=list&join=none&offset=0&option=com_acym&perCalls=1&task=loadEntityFront HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /images/ai-icon.png HTTP/1.1" 404 -
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
+统一站点服务器启动: 端口 8080
+  AI资讯站:  http://0.0.0.0/
+  早餐点单:  http://0.0.0.0/breakfast/
+Traceback (most recent call last):
+  File "/root/.openclaw/workspace/breakfast-order/site-server.py", line 303, in <module>
+    ReuseServer(("0.0.0.0", PORT), Handler).serve_forever()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib64/python3.11/socketserver.py", line 456, in __init__
+    self.server_bind()
+  File "/usr/lib64/python3.11/http/server.py", line 136, in server_bind
+    socketserver.TCPServer.server_bind(self)
+  File "/usr/lib64/python3.11/socketserver.py", line 472, in server_bind
+    self.socket.bind(self.server_address)
+OSError: [Errno 98] Address already in use
