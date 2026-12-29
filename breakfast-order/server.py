@@ -27,6 +27,7 @@ MENU = {
             "icon": "🍚",
             "items": [
                 {"id": "s1", "name": "小笼包", "emoji": "🥟", "icon": "icons/xiaolongbao.svg", "desc": "", "price": 0},
+                {"id": "s14", "name": "水煎包", "emoji": "🥟", "desc": "", "price": 0},
                 {"id": "s2", "name": "锅贴", "emoji": "🥟", "desc": "", "price": 0},
                 {"id": "s3", "name": "煎饼", "emoji": "🥞", "desc": "", "price": 0},
                 {"id": "s4", "name": "手抓饼", "emoji": "🫓", "desc": "", "price": 0},

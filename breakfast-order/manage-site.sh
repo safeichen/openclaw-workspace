@@ -28,7 +28,7 @@ case "$1" in
     pkill -9 -f "python3 $DIR/site-server.py" 2>/dev/null
     rm -f "$PID_FILE"; echo "已停止";;
   restart)
-    "$0" stop; sleep 2; "$0" start;;
+    bash "$DIR/manage-site.sh" stop; sleep 2; bash "$DIR/manage-site.sh" start;;
   status)
     if running; then echo "运行中 PID $(cat "$PID_FILE")  http://43.159.52.61/  http://43.159.52.61/breakfast/";
     else echo "未运行"; fi;;
