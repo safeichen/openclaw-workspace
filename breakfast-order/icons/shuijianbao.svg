@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="top" cx="0.38" cy="0.2" r="0.95">
+      <stop offset="0" stop-color="#FFFEF9"/>
+      <stop offset="0.6" stop-color="#FDF3DD"/>
+      <stop offset="1" stop-color="#EFD8AE"/>
+    </radialGradient>
+    <linearGradient id="crisp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5BC55"/>
+      <stop offset="0.5" stop-color="#DF8F26"/>
+      <stop offset="1" stop-color="#B46913"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 地面阴影 -->
+  <ellipse cx="32" cy="51.6" rx="18.4" ry="3" fill="#D8B27A" opacity=".35"/>
+
+  <!-- 包子主体：比小笼包更宽更扁 -->
+  <path d="M11 37.8
+           C11 29.6 12.4 23.8 15.4 20.6
+           A4.4 4.4 0 0 1 19.6 17.8
+           A4.4 4.4 0 0 1 24.4 16.5
+           A4.4 4.4 0 0 1 29.6 16
+           A4.4 4.4 0 0 1 34.4 16
+           A4.4 4.4 0 0 1 39.6 16.5
+           A4.4 4.4 0 0 1 44.4 17.8
+           A4.4 4.4 0 0 1 48.6 20.6
+           C51.6 23.8 53 29.6 53 37.8
+           C53 45 44.2 49.2 32 49.2
+           C19.8 49.2 11 45 11 37.8 Z"
+        fill="url(#top)" stroke="#C0945A" stroke-width="1.9" stroke-linejoin="round"/>
+
+  <!-- 褶皱：短一些，从顶部小揪散开 -->
+  <g stroke="#D6B07A" stroke-width="1.7" fill="none" stroke-linecap="round" opacity=".9">
+    <path d="M32 17.4q-3 2.6-4.6 6"/>
+    <path d="M32 17.4q3 2.6 4.6 6"/>
+    <path d="M32 17.4q-6.6 1.4-9.6 5"/>
+    <path d="M32 17.4q6.6 1.4 9.6 5"/>
+    <path d="M32 17.4q-9.8.2-13.8 3.4"/>
+    <path d="M32 17.4q9.8.2 13.8 3.4"/>
+  </g>
+
+  <!-- 顶部小揪 -->
+  <ellipse cx="32" cy="17.2" rx="3.2" ry="2.8" fill="#FFFBF0" stroke="#C0945A" stroke-width="1.6"/>
+  <path d="M30.6 15.7c1-.5 2.3-.2 2.9.6" stroke="#FFFFFF" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+
+  <!-- 焦脆的底：薄薄一层，只在底部 -->
+  <path d="M11.4 39
+           C17.4 42.4 24.2 43 32 43
+           C39.8 43 46.6 42.4 52.6 39
+           C52.8 44.6 45 49.4 32 49.4
+           C19 49.4 11.2 44.6 11.4 39 Z"
+        fill="url(#crisp)" stroke="#A96412" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- 焦底纹理 -->
+  <g fill="#8C5010" opacity=".32">
+    <ellipse cx="19.6" cy="45.6" rx="2" ry="1.05" transform="rotate(-8 19.6 45.6)"/>
+    <ellipse cx="25.8" cy="47.2" rx="2.3" ry="1.15" transform="rotate(-4 25.8 47.2)"/>
+    <ellipse cx="32" cy="47.8" rx="2.6" ry="1.15"/>
+    <ellipse cx="38.2" cy="47.2" rx="2.3" ry="1.15" transform="rotate(4 38.2 47.2)"/>
+    <ellipse cx="44.4" cy="45.6" rx="2" ry="1.05" transform="rotate(8 44.4 45.6)"/>
+  </g>
+  <g fill="#FBD68E" opacity=".5">
+    <ellipse cx="22.6" cy="45.4" rx="1.5" ry=".75" transform="rotate(-6 22.6 45.4)"/>
+    <ellipse cx="29" cy="46.8" rx="1.9" ry=".8" transform="rotate(-2 29 46.8)"/>
+    <ellipse cx="35.4" cy="46.8" rx="1.9" ry=".8" transform="rotate(2 35.4 46.8)"/>
+    <ellipse cx="41.4" cy="45.4" rx="1.5" ry=".75" transform="rotate(6 41.4 45.4)"/>
+  </g>
+
+  <!-- 白芝麻 -->
+  <g fill="#F8E9C0" stroke="#C79C55" stroke-width=".7">
+    <ellipse cx="24.8" cy="30" rx="1.5" ry="1" transform="rotate(-24 24.8 30)"/>
+    <ellipse cx="33.2" cy="26.4" rx="1.5" ry="1" transform="rotate(12 33.2 26.4)"/>
+    <ellipse cx="40.6" cy="30.4" rx="1.5" ry="1" transform="rotate(-8 40.6 30.4)"/>
+    <ellipse cx="28.4" cy="23.4" rx="1.4" ry=".95" transform="rotate(20 28.4 23.4)"/>
+    <ellipse cx="37.2" cy="23.2" rx="1.4" ry=".95" transform="rotate(-18 37.2 23.2)"/>
+  </g>
+
+  <!-- 葱花 -->
+  <g>
+    <rect x="27.4" y="34" width="3.2" height="1.9" rx=".95" fill="#6FB450" transform="rotate(-16 29 34.95)"/>
+    <rect x="35.6" y="35.4" width="3" height="1.8" rx=".9" fill="#7FC05C" transform="rotate(16 37.1 36.3)"/>
+    <rect x="31.4" y="37.4" width="2.8" height="1.7" rx=".85" fill="#5FA544" transform="rotate(-6 32.8 38.25)"/>
+  </g>
+
+  <!-- 热气 -->
+  <g stroke="#C7B79A" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".5">
+    <path d="M22.6 12.6c-2.2-2 1.6-3.3-.4-5.6"/>
+    <path d="M32 10.8c-2.2-2 1.6-3.3-.4-5.6"/>
+    <path d="M41.4 12.6c-2.2-2 1.6-3.3-.4-5.6"/>
+  </g>
+</svg>
