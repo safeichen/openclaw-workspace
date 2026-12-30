@@ -20,3 +20,22 @@
  M skills/imap-smtp-email/scripts/last-email-check.json
  M skills/imap-smtp-email/scripts/logs/cron-push.log
 [0;34m[INFO][0m 添加文件到暂存区...
+[0;34m[INFO][0m 提交更改: 自动备份: 更新 backup.log,breakfast-order/keepalive.log,breakfast-order/site-server.log,cron.log,generated-code, - 2026-12-30 22:00:04
+[main 08a4b76] 自动备份: 更新 backup.log,breakfast-order/keepalive.log,breakfast-order/site-server.log,cron.log,generated-code, - 2026-12-30 22:00:04
+ 10 files changed, 159 insertions(+), 5 deletions(-)
+[0;32m[SUCCESS][0m 提交成功: 自动备份: 更新 backup.log,breakfast-order/keepalive.log,breakfast-order/site-server.log,cron.log,generated-code, - 2026-12-30 22:00:04
+[0;34m[INFO][0m 推送到GitHub...
+[0;34m[INFO][0m 推送分支: main
+To github.com:safeichen/openclaw-workspace.git
+   f1d6132..08a4b76  main -> main
+[0;32m[SUCCESS][0m 推送成功
+[0;32m[SUCCESS][0m 自动备份完成
+[0;34m[INFO][0m 生成备份报告...
+[0;32m[SUCCESS][0m 备份报告已生成: /root/.openclaw/workspace/backup_report_20261230.txt
+[0;34m[INFO][0m 自动备份流程结束
+
+📊 备份摘要:
+   - 日志文件: /root/.openclaw/workspace/backup.log
+   - 报告文件: backup_report_20261230.txt
+   - 查看状态: git status
+
