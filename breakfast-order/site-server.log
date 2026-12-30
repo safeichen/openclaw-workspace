@@ -234386,3 +234386,8 @@ OSError: [Errno 98] Address already in use
 127.0.0.1 - - "GET /laravel/.env HTTP/1.1" 404 -
 127.0.0.1 - - code 404, message Not Found
 127.0.0.1 - - "GET /static/js/3.js HTTP/1.1" 404 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /cdn-cgi/trace HTTP/1.1" 404 -
+127.0.0.1 - - "GET / HTTP/1.1" 200 -
+127.0.0.1 - - code 404, message Not Found
+127.0.0.1 - - "GET /developmentserver/metadatauploader HTTP/1.1" 404 -
